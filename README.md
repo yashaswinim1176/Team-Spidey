@@ -2,6 +2,8 @@
 
 ### Your Typing Speed Decides Your Seat, But Your Patience Decides Your Destiny! 😂
 
+live demo in Google ai studiop  ; https://ksrtc-karnataka-seat-torture-corporation.ai.studio
+
 Welcome to **KSRTC – Karnataka Seat Torture Corporation**, a deliberately inconvenient yet fully functional bus seat booking website created for the **Dumbathon UI Challenge**.
 
 What happens when you combine an outdated Indian government website, a sarcastic bus conductor, disappearing buttons and a typing speed examination?
