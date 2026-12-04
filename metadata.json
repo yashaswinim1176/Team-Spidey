@@ -1,0 +1,6 @@
+{
+  "name": "KSRTC – Karnataka Seat Torture Corporation",
+  "description": "An intentionally terrible 2001 parody government bus seat booking portal where typing speed decides your seat and hide-and-seek controls test your patience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

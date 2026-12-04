@@ -1,0 +1,237 @@
+@import "tailwindcss";
+
+:root {
+  --ksrtc-cream: #f4efe1;
+  --ksrtc-yellow: #fff3b0;
+  --ksrtc-navy: #002855;
+  --ksrtc-red: #b81d13;
+  --ksrtc-grey: #c0c0c0;
+  --ksrtc-dark-grey: #6b6b6b;
+  --ksrtc-green: #1f7a3d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--ksrtc-cream);
+  color: #141414;
+  font-family: "Times New Roman", Times, Georgia, serif;
+  overflow-x: hidden;
+}
+
+.font-comic {
+  font-family: "Comic Neue", "Comic Sans MS", cursive, sans-serif;
+}
+
+.font-retro {
+  font-family: "VT323", "Courier Prime", monospace;
+}
+
+.font-mono-gov {
+  font-family: "Courier Prime", "Courier New", Courier, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.font-sans-gov {
+  font-family: Verdana, Tahoma, Arial, sans-serif;
+}
+
+.font-kannada {
+  font-family: "Noto Sans Kannada", "Comic Neue", sans-serif;
+}
+
+/* Classic 2001 Windows 98 / Indian Govt Portal 3D beveled boxes */
+.bevel-out {
+  border-top: 3px solid #ffffff;
+  border-left: 3px solid #ffffff;
+  border-right: 3px solid #555555;
+  border-bottom: 3px solid #555555;
+}
+
+.bevel-in {
+  border-top: 3px solid #555555;
+  border-left: 3px solid #555555;
+  border-right: 3px solid #ffffff;
+  border-bottom: 3px solid #ffffff;
+}
+
+.gov-button {
+  background: #d9d9d9;
+  color: #111111;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #444444;
+  border-bottom: 2px solid #444444;
+  cursor: pointer;
+  transition: transform 120ms ease, background-color 120ms ease;
+}
+
+.gov-button:hover {
+  background: #e6e0c8;
+}
+
+.gov-button:active {
+  border-top: 2px solid #444444;
+  border-left: 2px solid #444444;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+}
+
+.gov-button-red {
+  background: #b81d13;
+  color: #fffde7;
+  border-top: 3px solid #ff9a8b;
+  border-left: 3px solid #ff9a8b;
+  border-right: 3px solid #5a0a05;
+  border-bottom: 3px solid #5a0a05;
+  cursor: pointer;
+}
+
+.gov-button-red:hover {
+  background: #9c160d;
+}
+
+.gov-button-blue {
+  background: #002855;
+  color: #fff3b0;
+  border-top: 3px solid #4e7fb8;
+  border-left: 3px solid #4e7fb8;
+  border-right: 3px solid #001129;
+  border-bottom: 3px solid #001129;
+  cursor: pointer;
+}
+
+.gov-button-blue:hover {
+  background: #003b7a;
+}
+
+/* Marquee Ticker */
+@keyframes ksrtc-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: inline-flex;
+  white-space: nowrap;
+  animation: ksrtc-marquee 30s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Bus Earthquake / Pothole Shake */
+@keyframes pothole-shake {
+  0% { transform: translate(0px, 0px) rotate(0deg); }
+  10% { transform: translate(-7px, -4px) rotate(-1deg); }
+  20% { transform: translate(8px, 3px) rotate(1.2deg); }
+  30% { transform: translate(-9px, 5px) rotate(-1.3deg); }
+  40% { transform: translate(7px, -5px) rotate(1deg); }
+  50% { transform: translate(-6px, 4px) rotate(-0.8deg); }
+  60% { transform: translate(6px, -3px) rotate(1deg); }
+  70% { transform: translate(-5px, 2px) rotate(-0.6deg); }
+  80% { transform: translate(4px, -2px) rotate(0.5deg); }
+  90% { transform: translate(-3px, 1px) rotate(-0.3deg); }
+  100% { transform: translate(0px, 0px) rotate(0deg); }
+}
+
+.animate-earthquake {
+  animation: pothole-shake 0.42s linear infinite;
+}
+
+/* Bus engine idle bounce */
+@keyframes bus-bounce {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-3px); }
+}
+
+.animate-bus-bounce {
+  animation: bus-bounce 0.7s ease-in-out infinite;
+}
+
+/* Blinking retro notice */
+@keyframes retro-blink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0.25; }
+}
+
+.animate-retro-blink {
+  animation: retro-blink 1.1s steps(2, start) infinite;
+}
+
+/* Wheel spin */
+@keyframes wheel-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-wheel-spin {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: wheel-spin 1.1s linear infinite;
+}
+
+/* Disco horn secret animation */
+@keyframes disco-bus {
+  0% { filter: hue-rotate(0deg); transform: translateX(-8px) rotate(-2deg); }
+  25% { filter: hue-rotate(90deg); transform: translateX(8px) rotate(2deg); }
+  50% { filter: hue-rotate(180deg); transform: translateX(-8px) rotate(-2deg); }
+  75% { filter: hue-rotate(270deg); transform: translateX(8px) rotate(2deg); }
+  100% { filter: hue-rotate(360deg); transform: translateX(0px) rotate(0deg); }
+}
+
+.animate-disco-bus {
+  animation: disco-bus 0.55s linear infinite;
+}
+
+/* Upside down U-turn mode */
+.upside-down-mode {
+  transform: rotate(180deg);
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Subtle retro background grid */
+.retro-bg-pattern {
+  background-color: #f4efe1;
+  background-image:
+    linear-gradient(rgba(0, 40, 85, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 40, 85, 0.04) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Print Styles for Ticket & Trauma Certificate */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+  .print-only-card {
+    box-shadow: none !important;
+    border: 2px solid #000 !important;
+    margin: 0 !important;
+    width: 100% !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-earthquake,
+  .animate-bus-bounce,
+  .animate-retro-blink,
+  .animate-wheel-spin,
+  .animate-disco-bus {
+    animation: none !important;
+  }
+}
